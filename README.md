@@ -13,7 +13,8 @@ before it is given. VoteFiesta works with VotingPlugin (it keeps the vote reward
 with its own Votifier receiver.
 
 > **Status:** version 1.0.0: free edition on [SpigotMC](https://www.spigotmc.org/resources/votefiesta-free-vote-party-pinata-java-bedrock.141437/)
-> and in [Releases](../../releases/latest); full edition on [Payhip](https://payhip.com/b/2tPa5).
+> and [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/votefiesta-free), and in
+> [Releases](../../releases/latest); full edition on [Payhip](https://payhip.com/b/2tPa5).
 
 ## What buyers of other vote party plugins complain about
 
